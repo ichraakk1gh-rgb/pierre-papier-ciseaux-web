@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pierre Papier Ciseaux</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🎮 Pierre - Papier - Ciseaux</h1>
+        <p class="subtitle">Bienvenue dans notre jeu !</p>
+
+        <div class="score">
+            <div>
+                <h2>Joueur</h2>
+                <p id="scoreJoueur">0</p>
+            </div>
+            <div>
+                <h2>Ordinateur</h2>
+                <p id="scoreOrdinateur">0</p>
+            </div>
+        </div>
+
+        <h2>Choisissez votre coup :</h2>
+
+        <div class="buttons">
+            <button onclick="jouer('pierre')">🪨 Pierre</button>
+            <button onclick="jouer('papier')">📄 Papier</button>
+            <button onclick="jouer('ciseaux')">✂️ Ciseaux</button>
+        </div>
+
+        <div class="resultat">
+            <p id="choixJoueur">Votre choix : -</p>
+            <p id="choixOrdinateur">Choix ordinateur : -</p>
+            <h2 id="resultat">Bonne chance !</h2>
+        </div>
+
+        <button class="reset" onclick="recommencer()">
+            Recommencer
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
